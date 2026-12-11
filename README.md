@@ -1,0 +1,2 @@
+# Explainable-AI-for-Intrusion-Detection-Systems-XAI-LIME-SHAP-
+Architected an interpretable Machine Learning pipeline using Multi-Layer Perceptron (MLP) neural networks to classify and detect complex, non-linear intrusion signatures across high-dimensional network traffic data. Integrated state-of-the-art Explainable AI (XAI) frameworks (LIME and SHAP) to decode black-box neural network decisions .
